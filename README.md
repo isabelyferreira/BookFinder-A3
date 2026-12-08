@@ -1,7 +1,7 @@
 # BookFinder — Projeto A3
 
 **Disciplina:** Usabilidade, desenvolvimento web, mobile e jogos  
-**Integrante:** ISABELY VICTÓRIA DOS SANTOS FERREIRA  
+**Integrante:** ISABELY VICTÓRIA DOS SANTOS FERREIRA - RA:825127259 
 **Turma:** Usabilidade, desenvolvimento web, mobile e jogos - ADSLV1AN-SJB-90872157
 
 ---
@@ -213,8 +213,8 @@ Em 08/12/2026, foram compartilhadas capturas de tela do navegador demonstrando: 
 
 **Links da entrega (preencher somente após publicar):**
 
-- Repositório GitHub: `PREENCHER COM A URL REAL`.
-- Aplicação publicada: `PREENCHER COM A URL REAL`.
+- Repositório GitHub: https://github.com/isabelyferreira/BookFinder-A3
+- Aplicação publicada: https://book-finder-a3.vercel.app/
 
 ## 13. Considerações finais
 
@@ -222,5 +222,5 @@ O BookFinder demonstra a construção de uma aplicação React integrada a uma A
 
 ---
 
-**Autoria:** ISABELY VICTÓRIA DOS SANTOS FERREIRA  
+**Autoria:** ISABELY VICTÓRIA DOS SANTOS FERREIRA - RA:825127259
 **Turma:** Usabilidade, desenvolvimento web, mobile e jogos - ADSLV1AN-SJB-90872157
